@@ -30,6 +30,8 @@ This documentation is not manufacturing-ready.
 
 ## Files
 
+- [Printable cardboard fitting template (A4 PDF)](docs/eTiWi-Mini-fitting-A4.pdf). Print at 100% and check the 50 mm scale bar before cutting.
+
 - [Architecture](docs/architecture.md): signal and power flow.
 - [Bring-up tests](docs/bringup.md): measurable first-board checks.
 - [Hardware overview](hardware/README.md).

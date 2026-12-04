@@ -131,3 +131,7 @@ Stand: 2026-11-23
 - 2026-11-23: Provisional layout proposal `PCB_LAYOUT_CONSTRAINTS.md` for 160x32mm 4-layer *test* carrier, not user-approved final geometry. Explicit RP2354A switching regulator reference, ST pressure mechanical port, covered finger-pad routing and USB ESD gate. Added CI `check_footprints.py` for local pad IDs/polarity/mask only; NOT PCB DRC.
 
 - Pre-layout verification run 45179082291 passed: ERC 0/0, netlist gate PASS (27 critical pins, 6 linked groups, 8 electrodes), footprint invariant gate PASS, KiCad PDF generated. Four-page schematic remains valid; no PCB file/DRC. Treat 160×32 mm mechanical carrier only as proposed test geometry, not verified/approved fabrication size.
+
+## 2026-12-04 — Mini cardboard fitting template
+
+The Mini 160 × 32 mm outline and trial electrode positions in the [A4 fitting template](mini/docs/eTiWi-Mini-fitting-A4.pdf) are provisional until a physical fit check.
