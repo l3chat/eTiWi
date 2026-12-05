@@ -203,3 +203,7 @@ Keep `MEMORY.md` and `CHAT.md` consistent with the files being committed.
 - Updated design status with audited tests. Physical fabrication blockers
   remain (U3 assembly/stencil, L1 polarity/layout, J1 edge/ESD and mechanical
   fit). No `.kicad_pcb` or DRC yet.
+
+## 2026-12-04 — Mini cardboard fitting template
+
+Added the original printable cardboard template under mini/docs and linked it from mini/README.md. Next: try finger placement and cable exit with the cutouts.
